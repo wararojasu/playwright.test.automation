@@ -20,7 +20,7 @@ export default defineConfig({
   use: {
     trace: 'on-first-retry',
     headless : false,
-    baseURL: process.env.BASE_URL,
+    baseURL: process.env.UI_BASE_URL,
   },
 
   projects: [      
